@@ -11,3 +11,22 @@ Step 6: END
 ACTIVITY 2
 Algorithm:
 
+Step 1: START
+Step 2: FIRST NUMBER. STORE IT AS score1
+Step 3: SECOND NUMBER. STORE IT AS score2
+Step 4: THIRD NUMBER. STORE IT AS score3
+Step 5: COMPUTE AVERAGE = (score1+score2+score3)/3.
+Step 6: DISPLAY average
+Step 7: END
+
+ACTIVITY 3
+Algorithm:
+
+Step 1: START
+Step 2: ASK THE USER TO ENTER A NUMBER. STORE IT AS number.
+Step 3: CHECK IF number MOD2 equals 0
+Step 4: IF YES, DISPLAY "Even"
+Step 5: IF NO, DISPLAY "Odd"
+Step 6: END
+
+
